@@ -1,0 +1,119 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  min-height: 100vh;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.controls {
+  background-color: #3a3f47;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.product-selector {
+  margin-bottom: 15px;
+}
+
+.product-selector label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.product-selector select {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  min-width: 300px;
+}
+
+.product-info {
+  margin: 15px 0;
+}
+
+.product-info h3 {
+  color: #61dafb;
+  margin: 0;
+}
+
+.forecast-button {
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.forecast-button:hover:not(:disabled) {
+  background-color: #21a9c7;
+}
+
+.forecast-button:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+}
+
+.forecast-results {
+  background-color: #3a3f47;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.chart-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.forecast-summary {
+  text-align: left;
+}
+
+.forecast-summary h3 {
+  color: #61dafb;
+  margin-bottom: 15px;
+}
+
+.forecast-summary p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.stock-alert {
+  margin-top: 20px;
+}
+
+.alert {
+  padding: 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.low-stock {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.sufficient-stock {
+  background-color: #51cf66;
+  color: white;
+}
